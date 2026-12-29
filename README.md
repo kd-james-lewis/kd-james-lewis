@@ -1,4 +1,4 @@
-# KD James Lewis (James Kuitchouo)
+# KD James Lewis (Kuitchouo Djelakoun James Lewis)
 
 Full-Stack Software Engineer building web applications, APIs, and business systems with **Laravel 12**, **Next.js**, **NestJS**, and **MySQL**.  
 Founder **@KAURIS** · BTS / HND in Software Engineering (**IUC**) · Based in **Douala, Cameroon**.
